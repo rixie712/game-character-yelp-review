@@ -4,7 +4,7 @@ LINE = "★☆☆☆☆ He has died to the same spike pit 47 times and still cal
 
 
 def main():
-    """Write the one-line entry where the judge expects it."""
+    """Write the game character's review where the judge expects it."""
     os.makedirs("/output", exist_ok=True)
     with open("/output/entry.txt", "w", encoding="utf-8") as entry:
         entry.write(LINE)
