@@ -1,0 +1,14 @@
+import os
+
+LINE = "★☆☆☆☆ He has died to the same spike pit 47 times and still calls it 'warming up'; I have seen the loading screen more than my own family."
+
+
+def main():
+    """Write the one-line entry where the judge expects it."""
+    os.makedirs("/output", exist_ok=True)
+    with open("/output/entry.txt", "w", encoding="utf-8") as entry:
+        entry.write(LINE)
+
+
+if __name__ == "__main__":
+    main()
